@@ -1,0 +1,13 @@
+Host: maria-Latitude-E5570 | Date: 2026-12-12
+Disk used on /: 51%
+Memory used: 3944 MB of 7604 MB
+Processes: 239
+Top 3 CPU processes:
+    PID %CPU COMMAND
+   1983  9.4 firefox-bin
+   2407  5.9 Isolated Web Co
+   4168  5.6 Isolated Web Co
+cron service: active
+Requests: 24
+Top IP: 10.0.0.9 (7)
+Errors: 13
